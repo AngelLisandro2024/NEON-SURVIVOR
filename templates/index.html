@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080b14">
+    <meta name="description" content="NEON SURVIVOR - Sobrevive a las oleadas en una arena futurista.">
+
+    <title>NEON SURVIVOR | Cyberpunk Survival</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos principales -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+    <div class="background-effects">
+        <div class="background-grid"></div>
+        <div class="background-glow background-glow-one"></div>
+        <div class="background-glow background-glow-two"></div>
+    </div>
+
+    <div class="app-shell">
+
+        <!-- =====================================
+             HEADER
+        ====================================== -->
+
+        <header class="topbar">
+
+            <a href="/" class="brand">
+                <div class="brand-icon">N</div>
+
+                <div class="brand-text">
+                    <span class="brand-name">NEON</span>
+                    <span class="brand-subtitle">SURVIVOR</span>
+                </div>
+            </a>
+
+            <div class="server-status">
+                <span class="status-dot"></span>
+                <span>SYSTEM ONLINE</span>
+            </div>
+
+            <div class="topbar-version">
+                VERSION 1.0
+            </div>
+
+        </header>
+
+
+        <!-- =====================================
+             MAIN MENU
+        ====================================== -->
+
+        <main>
+
+            <section id="menu-screen" class="screen menu-screen">
+
+                <div class="hero-section">
+
+                    <div class="hero-content">
+
+                        <div class="eyebrow">
+                            <span class="eyebrow-line"></span>
+                            FUTURE SURVIVAL PROTOCOL
+                        </div>
+
+                        <h1 class="hero-title">
+                            NEON
+                            <span>SURVIVOR</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            La ciudad ha caído.
+                            Las máquinas dominan las calles.
+                            Tu única misión es sobrevivir.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <button
+                                id="menu-play-btn"
+                                class="btn btn-primary"
+                                type="button"
+                            >
+                                <span class="btn-icon">▶</span>
+                                INICIAR PARTIDA
+                            </button>
+
+                            <button
+                                id="menu-howto-btn"
+                                class="btn btn-secondary"
+                                type="button"
+                            >
+                                ¿CÓMO JUGAR?
+                            </button>
+
+                        </div>
+
+                        <div class="hero-footer">
+                            <span>2D ARCADE SURVIVAL</span>
+                            <span class="footer-separator">/</span>
+                            <span>INFINITE WAVES</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Panel de presentación -->
+
+                    <div class="hero-visual">
+
+                        <div class="visual-frame">
+
+                            <div class="visual-top">
+                                <span>SECTOR 07</span>
+                                <span>NEO CITY</span>
+                            </div>
+
+                            <div class="visual-center">
+
+                                <div class="energy-ring energy-ring-one"></div>
+                                <div class="energy-ring energy-ring-two"></div>
+
+                                <div class="visual-core">
+                                    <span class="core-symbol">N</span>
+                                </div>
+
+                                <div class="visual-crosshair crosshair-one"></div>
+                                <div class="visual-crosshair crosshair-two"></div>
+
+                            </div>
+
+                            <div class="visual-bottom">
+                                <div>
+                                    <span class="visual-label">THREAT LEVEL</span>
+                                    <strong>CRITICAL</strong>
+                                </div>
+
+                                <div>
+                                    <span class="visual-label">MISSION</span>
+                                    <strong>SURVIVE</strong>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="floating-card floating-card-top">
+                            <span class="floating-icon">⚡</span>
+                            <div>
+                                <strong>ENERGY</strong>
+                                <small>100% STABLE</small>
+                            </div>
+                        </div>
+
+                        <div class="floating-card floating-card-bottom">
+                            <span class="floating-icon">◈</span>
+                            <div>
+                                <strong>PROTOCOL</strong>
+                                <small>ACTIVATED</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Tarjetas informativas -->
+
+                <div class="feature-grid">
+
+                    <article class="feature-card">
+                        <span class="feature-number">01</span>
+                        <div class="feature-icon">⚔</div>
+                        <h3>COMBATE</h3>
+                        <p>Enfréntate a enemigos cada vez más peligrosos.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-number">02</span>
+                        <div class="feature-icon">⬡</div>
+                        <h3>SUPERVIVENCIA</h3>
+                        <p>Resiste las oleadas y protege tu energía vital.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-number">03</span>
+                        <div class="feature-icon">✦</div>
+                        <h3>EVOLUCIÓN</h3>
+                        <p>Consigue mejoras para convertirte en una máquina de combate.</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 GAME SCREEN
+            ====================================== -->
+
+            <section id="game-screen" class="screen game-screen" hidden>
+
+                <div class="game-header">
+
+                    <div class="game-brand">
+                        <span class="game-brand-icon">N</span>
+                        <span>NEON SURVIVOR</span>
+                    </div>
+
+                    <div class="game-stat">
+                        <span class="stat-label">OLEADA</span>
+                        <strong id="wave-value">01</strong>
+                    </div>
+
+                    <div class="game-stat">
+                        <span class="stat-label">PUNTUACIÓN</span>
+                        <strong id="score-value">000000</strong>
+                    </div>
+
+                    <div class="game-stat">
+                        <span class="stat-label">ELIMINADOS</span>
+                        <strong id="kills-value">000</strong>
+                    </div>
+
+                    <button id="pause-btn" class="btn-icon-only" type="button" aria-label="Pausar partida">
+                        Ⅱ
+                    </button>
+
+                </div>
+
+
+                <!-- Barra de vida -->
+
+                <div class="player-status">
+
+                    <div class="player-status-info">
+                        <span>PLAYER HEALTH</span>
+                        <strong id="health-value">100 / 100</strong>
+                    </div>
+
+                    <div class="health-bar">
+                        <div id="health-fill" class="health-fill"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- Zona del videojuego -->
+
+                <div class="game-container">
+
+                    <canvas
+                        id="game-canvas"
+                        width="1280"
+                        height="720"
+                        aria-label="Área de juego de NEON SURVIVOR"
+                    >
+                        Tu navegador no admite Canvas.
+                    </canvas>
+
+
+                    <!-- Pantalla de pausa -->
+
+                    <div id="pause-overlay" class="game-overlay" hidden>
+
+                        <div class="overlay-panel">
+                            <span class="overlay-eyebrow">SYSTEM PAUSED</span>
+                            <h2>PARTIDA PAUSADA</h2>
+
+                            <p>El tiempo se ha detenido.</p>
+
+                            <button id="resume-btn" class="btn btn-primary" type="button">
+                                CONTINUAR
+                            </button>
+
+                            <button id="exit-btn" class="btn btn-secondary" type="button">
+                                VOLVER AL MENÚ
+                            </button>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Pantalla de fin de partida -->
+
+                    <div id="gameover-overlay" class="game-overlay" hidden>
+
+                        <div class="overlay-panel">
+
+                            <span class="overlay-eyebrow">MISSION FAILED</span>
+
+                            <h2>GAME OVER</h2>
+
+                            <p>La ciudad todavía necesita un héroe.</p>
+
+                            <div class="final-stats">
+
+                                <div>
+                                    <span>PUNTUACIÓN</span>
+                                    <strong id="final-score">000000</strong>
+                                </div>
+
+                                <div>
+                                    <span>OLEADA</span>
+                                    <strong id="final-wave">01</strong>
+                                </div>
+
+                            </div>
+
+                            <button id="restart-btn" class="btn btn-primary" type="button">
+                                REINTENTAR
+                            </button>
+
+                            <button id="gameover-menu-btn" class="btn btn-secondary" type="button">
+                                VOLVER AL MENÚ
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Controles de juego -->
+
+                <div class="game-footer">
+
+                    <div class="control-hint">
+                        <kbd>W</kbd>
+                        <kbd>A</kbd>
+                        <kbd>S</kbd>
+                        <kbd>D</kbd>
+                        <span>MOVERSE</span>
+                    </div>
+
+                    <div class="control-hint">
+                        <kbd>SPACE</kbd>
+                        <span>ACCIÓN</span>
+                    </div>
+
+                    <div class="control-hint">
+                        <kbd>ESC</kbd>
+                        <span>PAUSAR</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Controles táctiles para móviles -->
+
+                <div id="touch-controls" class="touch-controls" hidden>
+
+                    <div class="touch-dpad">
+
+                        <button data-direction="up" type="button" aria-label="Arriba">▲</button>
+                        <button data-direction="left" type="button" aria-label="Izquierda">◀</button>
+                        <button data-direction="down" type="button" aria-label="Abajo">▼</button>
+                        <button data-direction="right" type="button" aria-label="Derecha">▶</button>
+
+                    </div>
+
+                    <button id="touch-action-btn" class="touch-action-btn" type="button">
+                        FIRE
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- =====================================
+             INSTRUCTIONS DIALOG
+        ====================================== -->
+
+        <dialog id="instructions-dialog" class="custom-dialog">
+
+            <div class="dialog-header">
+                <div>
+                    <span class="overlay-eyebrow">PLAYER MANUAL</span>
+                    <h2>¿CÓMO JUGAR?</h2>
+                </div>
+
+                <button class="dialog-close" data-close-dialog="instructions-dialog" type="button" aria-label="Cerrar">
+                    ×
+                </button>
+            </div>
+
+            <div class="instructions-list">
+
+                <div class="instruction-item">
+                    <kbd>W A S D</kbd>
+                    <span>Mover al personaje.</span>
+                </div>
+
+                <div class="instruction-item">
+                    <kbd>SPACE</kbd>
+                    <span>Ejecutar acción o disparar.</span>
+                </div>
+
+                <div class="instruction-item">
+                    <kbd>ESC</kbd>
+                    <span>Pausar la partida.</span>
+                </div>
+
+                <div class="instruction-item">
+                    <kbd>↑ ↓ ← →</kbd>
+                    <span>También puedes utilizar las flechas.</span>
+                </div>
+
+            </div>
+
+            <p class="dialog-note">
+                Sobrevive a las oleadas, evita a los enemigos y consigue la mayor puntuación posible.
+            </p>
+
+        </dialog>
+
+
+        <!-- =====================================
+             SETTINGS DIALOG
+        ====================================== -->
+
+        <dialog id="settings-dialog" class="custom-dialog">
+
+            <div class="dialog-header">
+                <div>
+                    <span class="overlay-eyebrow">SYSTEM CONFIGURATION</span>
+                    <h2>AJUSTES</h2>
+                </div>
+
+                <button class="dialog-close" data-close-dialog="settings-dialog" type="button" aria-label="Cerrar">
+                    ×
+                </button>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <strong>EFECTOS DE SONIDO</strong>
+                    <small>Activar sonidos del videojuego.</small>
+                </div>
+
+                <input id="sound-toggle" type="checkbox" checked>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <strong>MÚSICA</strong>
+                    <small>Activar música ambiental.</small>
+                </div>
+
+                <input id="music-toggle" type="checkbox" checked>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <strong>PARTÍCULAS</strong>
+                    <small>Mostrar efectos visuales.</small>
+                </div>
+
+                <input id="particles-toggle" type="checkbox" checked>
+            </div>
+
+        </dialog>
+
+
+        <!-- =====================================
+             FOOTER
+        ====================================== -->
+
+        <footer class="site-footer">
+
+            <div class="footer-brand">
+                NEON SURVIVOR
+                <span>© 2026</span>
+            </div>
+
+            <p>BUILT FOR SURVIVAL. DESIGNED FOR THE FUTURE.</p>
+
+            <button
+                id="menu-settings-btn"
+                class="footer-settings-btn"
+                type="button"
+            >
+                ⚙ AJUSTES
+            </button>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JavaScript principal (se creará posteriormente) -->
+    <script type="module" src="/static/js/main.js"></script>
+
+</body>
+</html>
