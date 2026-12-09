@@ -6,9 +6,9 @@ A futuristic survival experience built with **Python, FastAPI, JavaScript and HT
 
 ---
 
-Actualmente cuenta con una primera versión jugable, desplegada en Render y disponible para acceder desde el navegador.
+It currently has a playable first version, deployed on Render and available to access from the browser.
 
-🎮 Prueba el videojuego aquí:
+🎮 Try the video game here:
 https://neon-survivor-2bwe.onrender.com/
 
 ## Screenshots
