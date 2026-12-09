@@ -10,11 +10,13 @@ A futuristic survival experience built with **Python, FastAPI, JavaScript and HT
 
 ### Desktop Gameplay
 
-![NEON SURVIVOR Desktop Gameplay](docs/screenshots/desktop-gameplay.webp)
+<img width="1280" height="720" alt="Captura de pantalla (1574)" src="https://github.com/user-attachments/assets/26124d41-72ef-43bd-a35d-52f88cd94d07" />
+
 
 ### Mobile Gameplay
 
-![NEON SURVIVOR Mobile Gameplay](docs/screenshots/mobile-gameplay.webp)
+<img width="576" height="1208" alt="photo_4958616383088430402_y" src="https://github.com/user-attachments/assets/1e664cfd-b873-46aa-a5ad-8c84596fd31d" />
+
 
 ---
 
