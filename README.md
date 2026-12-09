@@ -1,14 +1,20 @@
 # NEON SURVIVOR
 
-\<p align="center">   \<strong>A Cyberpunk 2D Survival Arcade Game\</strong> \</p>
+### A Cyberpunk 2D Survival Arcade Game
 
-\<p align="center">   A futuristic survival experience built with Python, FastAPI, JavaScript and HTML5 Canvas. \</p>
+A futuristic survival experience built with **Python, FastAPI, JavaScript and HTML5 Canvas**.
 
-\<p align="center">   \<img src="docs/screenshots/desktop-gameplay.webp" alt="NEON SURVIVOR running on desktop" width="85%"> \</p>
+---
 
-\<p align="center">
-&#x20; \<img src="docs/screenshots/mobile-gameplay.webp" alt="NEON SURVIVOR running on mobile" width="30%">
-\</p>
+## Screenshots
+
+### Desktop Gameplay
+
+![NEON SURVIVOR Desktop Gameplay](docs/screenshots/desktop-gameplay.webp)
+
+### Mobile Gameplay
+
+![NEON SURVIVOR Mobile Gameplay](docs/screenshots/mobile-gameplay.webp)
 
 ---
 
@@ -38,17 +44,17 @@ It is designed to run directly in a web browser, including on mobile devices.
 
 ## Technologies Used
 
-| Technology      | Purpose                                  |
-| --------------- | ---------------------------------------- |
-| Python          | Backend programming                      |
-| FastAPI         | Web application and API                  |
-| Uvicorn         | ASGI server                              |
-| Jinja2          | HTML template rendering                  |
-| HTML5           | Application structure                    |
-| CSS3            | Responsive interface and visual design   |
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| FastAPI | Web application and API |
+| Uvicorn | ASGI server |
+| Jinja2 | HTML template rendering |
+| HTML5 | Application structure |
+| CSS3 | Responsive interface and visual design |
 | JavaScript ES6+ | Game logic and application functionality |
-| Canvas API      | 2D rendering and animations              |
-| LocalStorage    | Browser-side settings persistence        |
+| Canvas API | 2D rendering and animations |
+| LocalStorage | Browser-side settings persistence |
 
 ## Gameplay
 
@@ -64,14 +70,14 @@ The objective is simple: survive as many enemy waves as possible.
 
 **Desktop**
 
-| Key   | Action          |
-| ----- | --------------- |
-| W / ↑ | Move up         |
-| A / ← | Move left       |
-| S / ↓ | Move down       |
-| D / → | Move right      |
-| SPACE | Shoot           |
-| ESC   | Pause or resume |
+| Key | Action |
+|---|---|
+| W / ↑ | Move up |
+| A / ← | Move left |
+| S / ↓ | Move down |
+| D / → | Move right |
+| SPACE | Shoot |
+| ESC | Pause or resume |
 
 **Mobile**
 
@@ -105,11 +111,6 @@ cd NEON-SURVIVOR
 
 ```powershell
 py -m venv venv
-```
-
-Activate it:
-
-```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
@@ -163,39 +164,44 @@ NEON-SURVIVOR/
 │
 ├── main.py
 ├── requirements.txt
+├── README.md
 │
 ├── templates/
 │   └── index.html
 │
-└── static/
-    ├── css/
-    │   └── style.css
-    │
-    ├── js/
-    │   ├── main.js
-    │   │
-    │   └── game/
-    │       ├── Game.js
-    │       ├── Player.js
-    │       ├── Enemy.js
-    │       ├── Projectile.js
-    │       ├── Particle.js
-    │       ├── Input.js
-    │       ├── Collision.js
-    │       └── World.js
-    │
-    └── assets/
-        ├── images/
-        └── audio/
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   │
+│   ├── js/
+│   │   ├── main.js
+│   │   └── game/
+│   │       ├── Game.js
+│   │       ├── Player.js
+│   │       ├── Enemy.js
+│   │       ├── Projectile.js
+│   │       ├── Particle.js
+│   │       ├── Input.js
+│   │       ├── Collision.js
+│   │       └── World.js
+│   │
+│   └── assets/
+│       ├── images/
+│       └── audio/
+│
+└── docs/
+    └── screenshots/
+        ├── desktop-gameplay.webp
+        └── mobile-gameplay.webp
 ```
 
 ## Project Status
 
 **Current Version: 1.0**
 
-NEON SURVIVOR is an early playable version featuring its core gameplay systems and responsive interface.
+NEON SURVIVOR is a playable version featuring its core gameplay systems, enemy waves, combat mechanics and responsive interface.
 
-Future improvements may include:
+### Future Improvements
 
 - Additional maps and environments.
 - More enemy types and combat mechanics.
@@ -208,17 +214,15 @@ Future improvements may include:
 
 **Angel Fernández**
 
-T.S.U. in Computer Science
-Computer Engineering Student
+T.S.U. in Informatics | Computer Engineering Student
+
 Backend & Full-Stack Developer
 
-GitHub: [@AngelLisandro2024](https://github.com/AngelLisandro2024)
-
-LinkedIn: [Angel Lisandro](https://www.linkedin.com/in/angel-lisandro-dev/)
+- GitHub: [@AngelLisandro2024](https://github.com/AngelLisandro2024)
+- LinkedIn: [Angel Lisandro](https://www.linkedin.com/in/angel-lisandro-dev/)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>NEON SURVIVOR\</strong>\<br>
-&#x20; Built for Survival. Designed for the Future.
-\</p>
+### NEON SURVIVOR
+
+*Built for Survival. Designed for the Future.*
